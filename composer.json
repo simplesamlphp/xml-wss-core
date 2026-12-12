@@ -6,7 +6,9 @@
     "authors": [
         {
             "name": "Tim van Dijen",
-            "email": "tvdijen@gmail.com"
+            "email": "tvdijen@gmail.com",
+            "homepage": "https://www.buymeacoffee.com/tvdijen",
+            "role": "Main developer"
         }
     ],
     "require": {
@@ -14,13 +16,14 @@
         "ext-dom": "*",
         "ext-spl": "*",
 
-        "simplesamlphp/assert": "~3.0",
-        "simplesamlphp/xml-common": "~3.0",
-        "simplesamlphp/xml-security": "~3.0"
+        "simplesamlphp/assert": "^3.0",
+        "simplesamlphp/xml-common": "^3.3",
+        "simplesamlphp/xml-security": "^3.2"
     },
     "require-dev": {
-        "simplesamlphp/simplesamlphp-test-framework": "~2.0",
-        "simplesamlphp/xml-soap": "~3.0"
+        "phpunit/phpunit": "^13.3",
+        "simplesamlphp/simplesamlphp-test-framework": "^2.0",
+        "simplesamlphp/xml-soap": "^3.1"
     },
     "autoload": {
         "psr-4": {
